@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<style>
+/* Responsive Design */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    background-color: #244a91;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 30px;
+    margin: 15px;
+}
+
+.project-card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #244a91;
+    color: white;
+}
+
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    section {
+        padding: 15px;
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation Hover Effect */
+nav a {
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+    transform: scale(1.1);
+}
+
+/* Section Hover Effect */
+section {
+    transition: 0.3s ease;
+}
+
+section:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Project Hover Effect */
+.project-card {
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.resume-btn {
+    display: inline-block;
+    background-color: #244a91;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.resume-btn:hover {
+    background-color: #16336b;
+    transform: scale(1.05);
+}
+
+</style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+ <body>
+
+    <!-- Header Section -->
+    <header id="home">
+
+        <h1>My Portfolio</h1>
+
+        <p>Hello! I am an aspiring Software Developer.</p>
+
+     <a href="resume.pdf" download class="resume-btn">
+      Download My Resume
+     </a>
+
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+    <!-- About Section -->
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+        Hello! My name is Sathwika.
+
+        I am currently pursuing MCA.
+
+        I am an aspiring Software Developer
+        interested in learning programming,
+        web development and building
+        real-world applications.
+
+        My goal is to become a skilled
+        Software Developer.
+    </p>
+
+</section>
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python (Beginner)</li>
+        <li>MySQL</li>
+        <li>Java (Beginner)</li>
+    </ul>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-card">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+            A personal portfolio website developed
+            using HTML, CSS and JavaScript to showcase
+            my skills, education and projects.
+        </p>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        <p><strong>Status:</strong> In Progress</p>
+    </div>
+
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <p>I would love to connect with you!</p>
+
+    <p>
+        Email:
+        <a href="mailto:sathwikathallapalli26@gmail.com">
+            sathwikathallapalli26@gmail.com
+        </a>
+    </p>
+
+    <p>
+        LinkedIn:
+        <a href="#" target="_blank">My LinkedIn Profile</a>
+    </p>
+
+    <p>
+        GitHub:
+        <a href="#" target="_blank">My GitHub Profile</a>
+    </p>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-card">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+            A personal portfolio website developed
+            using HTML, CSS and JavaScript to showcase
+            my skills, education and projects.
+        </p>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        <p><strong>Status:</strong> In Progress</p>
+    </div>
+
+</section>
+
+<!-- Footer Section -->
+<footer>
+    <p>&copy; 2026 Sathwika Thallapalli.
+    All Rights Reserved.</p>
+    <p>Designed and Developed by Sathwika</p>
+</footer>
+
+
+</body>   
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+        <h3>Student Management System</h3>
+
+        <p>
+            A beginner project designed to manage student
+            records, add student details and display
+            student information.
+        </p>
+
+        <p><b>Technologies:</b> Python</p>
+
+        <p><b>Status:</b> In Progress</p>
+    </div>
+
+</section>
+
+
+</html>
